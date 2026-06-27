@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evaluacion 2</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="logo">Eventos</span>
+      <nav>
+        <button class="nav-btn active" data-section="eventos">Eventos</button>
+        <button class="nav-btn" data-section="ponentes">Ponentes</button>
+        <button class="nav-btn" data-section="patrocinadores">Patrocinadores</button>
+        <button class="nav-btn" data-section="perfiles">Perfiles</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div class="modal">
+        <div class="modal-header">
+          <h2 id="modal-title"></h2>
+          <button id="modal-close-btn">x</button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" id="modal-cancel-btn">Cancelar</button>
+          <button class="btn btn-primary" id="modal-save-btn">Guardar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="confirm-overlay" class="modal-overlay hidden">
+      <div class="modal modal-sm">
+        <div class="modal-header"><h2>Confirmar eliminacion</h2></div>
+        <div class="modal-body"><p id="confirm-msg"></p></div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" id="confirm-cancel-btn">Cancelar</button>
+          <button class="btn btn-danger" id="confirm-ok-btn">Eliminar</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="section-eventos" class="section active">
+      <div class="section-header">
+        <h1>Eventos</h1>
+        <button class="btn btn-primary" id="btn-nuevo-evento">Nuevo evento</button>
+      </div>
+      <div class="table-wrapper">
+        <table><thead><tr>
+          <th>ID</th><th>Nombre</th><th>Tipo</th><th>Fecha</th><th>Capacidad</th><th>Ponente</th><th>Acciones</th>
+        </tr></thead><tbody id="body-eventos"></tbody></table>
+      </div>
+    </section>
+
+    <section id="section-ponentes" class="section">
+      <div class="section-header">
+        <h1>Ponentes</h1>
+        <button class="btn btn-primary" id="btn-nuevo-ponente">Nuevo ponente</button>
+      </div>
+      <div class="table-wrapper">
+        <table><thead><tr>
+          <th>ID</th><th>Nombre</th><th>Especialidad</th><th>Email</th><th>Experiencia</th><th>Acciones</th>
+        </tr></thead><tbody id="body-ponentes"></tbody></table>
+      </div>
+    </section>
+
+    <section id="section-patrocinadores" class="section">
+      <div class="section-header">
+        <h1>Patrocinadores</h1>
+        <button class="btn btn-primary" id="btn-nuevo-patrocinador">Nuevo patrocinador</button>
+      </div>
+      <div class="table-wrapper">
+        <table><thead><tr>
+          <th>ID</th><th>Empresa</th><th>Sector</th><th>Monto Aporte</th><th>Eventos</th><th>Acciones</th>
+        </tr></thead><tbody id="body-patrocinadores"></tbody></table>
+      </div>
+    </section>
+
+    <section id="section-perfiles" class="section">
+      <div class="section-header">
+        <h1>Perfiles</h1>
+        <button class="btn btn-primary" id="btn-nuevo-perfil">Nuevo perfil</button>
+      </div>
+      <div class="table-wrapper">
+        <table><thead><tr>
+          <th>ID</th><th>Bibliografia</th><th>LinkedIn</th><th>Pagina Web</th><th>Ponente</th><th>Acciones</th>
+        </tr></thead><tbody id="body-perfiles"></tbody></table>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
